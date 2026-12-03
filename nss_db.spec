@@ -10,10 +10,10 @@
 Summary:	NSS library for DB
 Name:		nss_db
 Version:	2.2.3
-Release:	0.%{pre}.14
+Release:	0.%{pre}.15
 License:	GPLv2
 Group:		System/Libraries
-Url:		https://sources.redhat.com/glibc/
+Url:		https://sourceware.org/glibc/
 Source0:	ftp://sources.redhat.com/pub/glibc/releases/nss_db-%{arcver}.tar.bz2
 Source1:	makedb.man
 Source100:	nss_db.rpmlintrc
